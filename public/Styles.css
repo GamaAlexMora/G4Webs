@@ -340,3 +340,70 @@ nav a:hover {
     flex-direction: column;
   }
 }
+
+@media (max-width: 768px) {
+
+  /* Ocultar navegación */
+  nav {
+    display: none;
+  }
+
+  /* Ajustar hero */
+  .hero {
+    padding: 60px 0;
+  }
+
+  .hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero-text h2 {
+    font-size: 2.5rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+
+  /* Botones hero */
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  /* CTA */
+  .cta-content {
+    padding: 40px 25px;
+  }
+
+  .cta-content h2 {
+    font-size: 1.8rem;
+    line-height: 1.4;
+  }
+
+  .cta-content .btn {
+    width: 100%;
+    display: block;
+  }
+
+  /* Footer */
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .redes {
+    justify-content: center;
+  }
+
+  #Polarizado {
+        min-height: 250px;
+    }
+
+}
+
